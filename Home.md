@@ -42,13 +42,11 @@ Jarvis lets you map complex or frequently used shell commands to short aliases. 
 - Node.js (v14 or higher recommended)
 - npm
 
-### Installing from GitHub Packages
+### Installing from NPM Packages
 
-1. Add the registry to your `.npmrc` (in your project root or home directory):
-    ```
-    @SandeepK1729:registry=https://npm.pkg.github.com
-    ```
-
+```bash
+npm i @sandeepk1729/jarvis
+```
 ---
 
 ## Getting Started
